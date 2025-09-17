@@ -1,0 +1,19 @@
+# Exclude source files, tests, configs, and assets not needed in the npm package
+public/
+tests/
+*.test.*
+*.spec.*
+*.md
+*.ts
+*.tsx
+.vscode/
+node_modules/
+dist/
+build/
+vite.config.ts
+jest.config.cjs
+babel.config.cjs
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+eslint.config.js
